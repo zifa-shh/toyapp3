@@ -1,0 +1,18 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Microposts</h1>
+
+<div id="microposts">
+  <% @microposts.each do |micropost| %>
+    <div>
+      <p><strong>Content:</strong> <%= micropost.content %></p>
+      <p><strong>User:</strong> <%= micropost.user.name %></p>
+      <p>
+        <%= link_to "Show this micropost", micropost %>
+      </p>
+    </div>
+    <hr>
+  <% end %>
+</div>
+
+<%= link_to "New micropost", new_micropost_path %>
